@@ -13,3 +13,5 @@ __pycache__/
 *.jks
 *.p8
 *.p12
+.astro/
+scripts/broken-links.txt
